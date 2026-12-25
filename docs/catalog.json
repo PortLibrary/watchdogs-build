@@ -1,0 +1,1169 @@
+[
+  {
+    "repo": "APF2K8iOS",
+    "revision": "1d447425a05c0273563ce0df4c3e33673e72f828",
+    "title": "All-Pro Football 2K8",
+    "disc": "1",
+    "media": "7744078F",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "981a57143b0a665b2220f72366e1368c5374b91c77a22d93945439d51a2cd28f"
+      }
+    ]
+  },
+  {
+    "repo": "AssassinsCreed3iOS",
+    "revision": "f2409d21ac85373b249c96619d0a1d410fdecc52",
+    "title": "Assassin's Creed III",
+    "disc": "1",
+    "media": "45F25A2A",
+    "files": [
+      {
+        "path": "scimitar_final.xex",
+        "sha256": "4af86b7eb4630379cafac1a8a5ee6f25caa5352182e380f52ca6d1052bad1a98"
+      }
+    ]
+  },
+  {
+    "repo": "BatmanACiOS",
+    "revision": "f3aedea3c3f7298ce85ef14ec943edbcc1e0ef6a",
+    "title": "Batman: Arkham City Game of the Year Edition",
+    "disc": "1",
+    "media": "5D278B66",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "41a227c9f628bec11994e007ead7d4aa5bb72822ba21aae92e32c55f66fb9d5a"
+      }
+    ]
+  },
+  {
+    "repo": "Battle3iOS",
+    "revision": "63b986af8609f39807b2ed296ae13849004f72f6",
+    "title": "Battlefield 3",
+    "disc": "2",
+    "media": "511536A8",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "b4c6ecc141f312cd9f3efeb8ddd28dfdd89a107b5578a0c85b2dc4dd1722ee3d"
+      },
+      {
+        "path": "bf.splash.xex",
+        "sha256": "1e0ba4486770f4dcea1e82ab910d297a63d9cd97d4e94de15b5d57d90a7fc464"
+      },
+      {
+        "path": "bf.main.xex",
+        "sha256": "90e512d0a1f8982cfd6b2aa8856efe4383513fad78efdccf3d1db11a8b89f2c9"
+      },
+      {
+        "path": "engine.buildinfo.xex",
+        "sha256": "5af3cd1811d643af6a49c17fb7e89bd22c24edcc9c6a4239c6107d5dd3d7b7e9"
+      }
+    ]
+  },
+  {
+    "repo": "Battle4iOS",
+    "revision": "4ec63b44a43c45e5a6aaea58109ab4af5ad29ab0",
+    "title": "Battlefield 4",
+    "disc": "2",
+    "media": "48D23B6E",
+    "files": [
+      {
+        "path": "Default.xex",
+        "sha256": "0018cb3bb4d732556a513861def03f762a574910431881a47cc041a79e1c22b4"
+      },
+      {
+        "path": "BF.Splash.xex",
+        "sha256": "0c50d1d32bf8986506e8e0e30f8dc3fe0e98fce041f1992ad62010778b752773"
+      },
+      {
+        "path": "BF.Main.xex",
+        "sha256": "87434aafb1baefa60a3d10580db57253a108a55ba55ad283dc18153b53ac3254"
+      },
+      {
+        "path": "Engine.BuildInfo.xex",
+        "sha256": "1699547927bd3a68258ee958513a55ba517b782713f667abf94ddf0cabc59b6d"
+      }
+    ]
+  },
+  {
+    "repo": "BattlefieldHardlineiOS",
+    "revision": "fde86b2d8d684324821ef474c04006df497f11c9",
+    "title": "Battlefield Hardline",
+    "disc": "2",
+    "media": "6D5C564F",
+    "files": [
+      {
+        "path": "Default.xex",
+        "sha256": "1399f39c11974491a807bb185d875464ccf17383b593d1f0c3952aab6ba028d0"
+      },
+      {
+        "path": "BF.Splash.xex",
+        "sha256": "7ae0ec2c9f8bd17a6f70293a7902cac5563850b4da9c3a255982733e3fa88843"
+      },
+      {
+        "path": "BF.Main.xex",
+        "sha256": "f3ba690a7ea0709a644d024776a54fcfad203bc929706d93d6cbfbae88d335fa"
+      },
+      {
+        "path": "Engine.BuildInfo.xex",
+        "sha256": "5e0b5df90efff6f2e5982fbfe9648031c7c26ae84aabfa46d09e5b59280f5465"
+      }
+    ]
+  },
+  {
+    "repo": "BadCompanyiOS",
+    "revision": "e3ced2b55fb79676c6830b45221cd1ff4d790c83",
+    "title": "Battlefield: Bad Company",
+    "disc": "1",
+    "media": "75F7BA6A",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "ae42f7cc30ab3217af04f1c3c6a5ddb7e640d1e7df73b32f2877905a7d4d2670"
+      }
+    ]
+  },
+  {
+    "repo": "BadCompany2iOS",
+    "revision": "011eddceec65e21fd85e86f6a708cb86a18eacb7",
+    "title": "Battlefield: Bad Company 2",
+    "disc": "1",
+    "media": "1016DA55",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "38119987d58feaf61e8202375061ada2635871ef33eae65bb360a32599d96d90"
+      },
+      {
+        "path": "splash.xex",
+        "sha256": "19f1a75b8360ffb798d4ad814fe31fdfc11e9597e2d8511dded1ec436ee179ab"
+      },
+      {
+        "path": "game.xex",
+        "sha256": "67ec9d12a173ee6ae481817da14f7cda3703bbc40cbfe6e9c9f91be3321df0b4"
+      }
+    ]
+  },
+  {
+    "repo": "CODAdvancedWarfareiOS",
+    "revision": "de558654dc1b14c865ec05c375356bc74a58a88f",
+    "title": "Call of Duty: Advanced Warfare",
+    "disc": "1",
+    "media": "4FA17C64",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "a8b1e99c27d6d03a0b0700e6eada1e7d24ee4b194e3c9fa844f16c25f8376a73"
+      }
+    ]
+  },
+  {
+    "repo": "CODBlackOPSIIiOS",
+    "revision": "73e96a14721b8b8d0636e1b3c82d61f1e7d6da49",
+    "title": "Call of Duty: Black Ops II",
+    "disc": "1",
+    "media": "05C7492A",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "3b679d48bfee1d2fdd6fdb826bd30481607c45307fd74aaa949045182ab3b3f4"
+      }
+    ]
+  },
+  {
+    "repo": "CODGhostsiOS",
+    "revision": "006100778a37aa845e92750fb3d29a3306ebe60b",
+    "title": "Call of Duty: Ghosts",
+    "disc": "1",
+    "media": "3CC5A411",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "3e6f27984e295394abb16d9e24662c73162ccc98c09161e5fcfa39a2c9c363f0"
+      }
+    ]
+  },
+  {
+    "repo": "CODMW3iOS",
+    "revision": "aa521e609dafda382e65141aac1dfe98b8057cd2",
+    "title": "Call of Duty: Modern Warfare 3",
+    "disc": "1",
+    "media": "30775D59",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "e94de720373d668a2bd592dfc74339bfbbc98cca993176fcd055b1449633bcd1"
+      }
+    ]
+  },
+  {
+    "repo": "CaptainAmericaiOS",
+    "revision": "d9299ff407932c7c1191c12834341e8bfbe6f8c6",
+    "title": "Captain America: Super Soldier",
+    "disc": "1",
+    "media": "74041439",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "8653b966e74a6bcfe7535c6b23a287ccfe50d486a1e4c7ec083758a70c342d9f"
+      }
+    ]
+  },
+  {
+    "repo": "cry2iOS",
+    "revision": "7e17d669aa768f1e13c4d53d01a2f37bb6bf0ed1",
+    "title": "Crysis 2",
+    "disc": "1",
+    "media": "6A9CA6D7",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "a77c42111c94e1175b5c95a1f1e9a32ed82eb5281410d313a63a2a30614b8ff3"
+      }
+    ]
+  },
+  {
+    "repo": "CryiOS",
+    "revision": "ade1c7e0a61b702711e73597b33d4c25afbf18df",
+    "title": "Crysis 3",
+    "disc": "1",
+    "media": "23955AA4",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "90b412680943fe89a3098ca72bbce3ec0ad442c2f77bd51726ab985c8021eaf5"
+      }
+    ]
+  },
+  {
+    "repo": "DevilMayCry4iOS",
+    "revision": "06e7367d4605ba824f630ccf514b69070a22f976",
+    "title": "Devil May Cry 4",
+    "disc": "1",
+    "media": "6729D527",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "73472b0348d4abf23a27c80ee6c5ec7f3894783c6b816d38f670af4fe74b0a38"
+      }
+    ]
+  },
+  {
+    "repo": "Fallout3iOS",
+    "revision": "ce783ad89326337635afdef458ae135ffdaf03a9",
+    "title": "Fallout 3",
+    "disc": "1",
+    "media": "66420EB4",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "a8c568e5ded73479eb901d913af83634cb33a66331cea9f1c090059a88d56396"
+      }
+    ]
+  },
+  {
+    "repo": "Fifa19iOS",
+    "revision": "c21ea0d731aaed756512f58110d0b5c886837642",
+    "title": "FIFA 19 Legacy Edition",
+    "disc": "1",
+    "media": "4319052B",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "15c89acd8f16644e547801108d2bc8c033a5e47b45aed62076e2bfd4b0110703"
+      },
+      {
+        "path": "cardsdllzf.xex.dll",
+        "sha256": "2f4af50df8c3b5571872ac34ab6e511cc145122af83254e6e698f0e369ea17d6"
+      },
+      {
+        "path": "dlc/dlc_powdll/dlc/powdll/powdllzf.xex.dll",
+        "sha256": "1a7d0f7104392948405523c5ce55d1a0496defcf61f0c0076ce48860338a7fa8"
+      },
+      {
+        "path": "dlc/dlc_footballcompeng/dlc/footballcompeng/footballcompengzf.xex.dll",
+        "sha256": "33223b8f76dcd9d7074e0e9ffd80fa297f9fce741f23bdc8b1ab532dd9ba62c0"
+      }
+    ]
+  },
+  {
+    "repo": "FSTREETiOS",
+    "revision": "2c67c644de58c36e36d46ba9b64ee0be5cdf4415",
+    "title": "FIFA Street",
+    "disc": "1",
+    "media": "78AA9072",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "f4902ab0a2515ca64675544852a0263ba429863dad13dc19b7c2d989c97aa2b1"
+      },
+      {
+        "path": "fifadllzf.xex.dll",
+        "sha256": "9d2fb47c3caf279d55962f671afc5b8eb7a597717d44ccb5995dd002a3c26201"
+      },
+      {
+        "path": "dlc/dlc_footballcompeng/dlc/footballcompeng/footballcompengzf.xex.dll",
+        "sha256": "a5fa0ee8c6f877636f4b5498eadbd23180d28532cb9e2f7a53da872fd890ba81"
+      }
+    ]
+  },
+  {
+    "repo": "FStreet3iOS",
+    "revision": "36f05283324fffb68f7a49c23d0ebf07ce9f654d",
+    "title": "FIFA Street 3",
+    "disc": "1",
+    "media": "7E7B76ED",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "1b4cd0fd2973fdea5f4f8b4907c6db67fb061c4173193c22144dd027b0a5d792"
+      }
+    ]
+  },
+  {
+    "repo": "FightNight3iOS",
+    "revision": "5945b9e7fe5d0ac0da6ff34fe6787e9b940fb388",
+    "title": "Fight Night Round 3",
+    "disc": "1",
+    "media": "022202E5",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "5d583bc4c6a3a13085508a823eff4ebe676a0131ed7f2d5ccf2f14eb0e47332f"
+      }
+    ]
+  },
+  {
+    "repo": "Horizon2iOS",
+    "revision": "f4ddcdcebfbd7ea723b466639d4d3104685df269",
+    "title": "Forza Horizon 2",
+    "disc": "1",
+    "media": "7C7779D1",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "516b04d7c69313cc581062e44030af3636f689e7f09eed1a709e4319f031feb7"
+      },
+      {
+        "path": "xmediafacade_default.xex",
+        "sha256": "1b0801641622f04390ece6cdc0e2d1c0af3aee47cad59ec5c4999a3a3ea56490"
+      },
+      {
+        "path": "speechfacade_default.xex",
+        "sha256": "275ed7039b08f3d9bfb0fb690b641dc9d97323e73bcf7a4618c84c0306227878"
+      }
+    ]
+  },
+  {
+    "repo": "GTAIViOS",
+    "revision": "0e33c0a328878fc467ada9f9c05ce0fefb945d02",
+    "title": "Grand Theft Auto IV",
+    "disc": "1",
+    "media": "6AC07221",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "586f29cdf8c6c06115ec007d2aa3ee4f39c0c22a5a508209138a6df0efa0ac37"
+      }
+    ]
+  },
+  {
+    "repo": "GTAViOS",
+    "revision": "f4203478748d9a56704156040125865554b71ce8",
+    "title": "Grand Theft Auto V",
+    "disc": "2",
+    "media": "79E465C5",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "f0ca93fbe6b3dfbf50c026e0d77a71e8294b13a5a775af1b6a64f07b0fc10a3d"
+      }
+    ]
+  },
+  {
+    "repo": "LanterniOS",
+    "revision": "d51cd8788d307abc7343ab7e1b7830c9a964314e",
+    "title": "Green Lantern: Rise of the Manhunters",
+    "disc": "1",
+    "media": "20E053E5",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "5a35def56a646cc10b5bca00dcf56d6754368cc263236d63d11dfa1c70159e60"
+      }
+    ]
+  },
+  {
+    "repo": "Halo4iOS",
+    "revision": "1684e909a03b95c655467d191e65bf1eaf7c02c4",
+    "title": "Halo 4",
+    "disc": "1",
+    "media": "1C9D20BC",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "cc9d2ca4ff8c70eb7ece86729a6da8f0b2a49201ca1a7385cf64dc4666183d6b"
+      }
+    ]
+  },
+  {
+    "repo": "HaloWarsiOS",
+    "revision": "253b1256fae56079812a83a5d8cb967f1ac2c996",
+    "title": "Halo Wars",
+    "disc": "1",
+    "media": "2648B23F",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "08b45139d966a2a1c4c9f4298317d6e89b093fe25d5a364d2b81b9c416ae4ac3"
+      }
+    ]
+  },
+  {
+    "repo": "HaloReachiOS",
+    "revision": "cff43980cb7304c26650dad9fe8456de5094525e",
+    "title": "Halo: Reach",
+    "disc": "1",
+    "media": "FFFFFDEB",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "db69dc62a0d2023dbe48d62d9304f6c1114586d5d52c51123c0d84027ecc98fb"
+      },
+      {
+        "path": "waveshell-xbox.dll",
+        "sha256": "8f2bad4db238ddf413a71af12a0280c6a6b0a205c2fe5b096bcb593e24ef5cd4"
+      },
+      {
+        "path": "waveslibdll.dll",
+        "sha256": "661ae37296d393ba1b1ab5adb9e6add07a3be3fe33efec592ec26a2e60974505"
+      },
+      {
+        "path": "waves/q10.dll",
+        "sha256": "db96d079c510d6d1753fdb4771d56d1c4c7f77bd55ce5e6f720ac5a76a61d0f1"
+      },
+      {
+        "path": "waves/l360.dll",
+        "sha256": "9a7d911e161fd6fe5ac7ee42ce263534f6a731c9845ec83c6c9d207fa199a5d3"
+      }
+    ]
+  },
+  {
+    "repo": "HPDH1iOS",
+    "revision": "f39eb45e1139103e479a663d7a2bf32ee772fe10",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "disc": "1",
+    "media": "17BE1865",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "6501874dbfafa238048eb1aaebe1c17d9c5a11f6c9e98fff0f714e64b335471e"
+      }
+    ]
+  },
+  {
+    "repo": "HPDH2iOS",
+    "revision": "8b70527f292d5f2ebf5758bd180e0e889e5f6806",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "disc": "1",
+    "media": "0F058029",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "885309ad787514674f35673287c74db0b2aced1906f2b4b962ec34ff3e247357"
+      }
+    ]
+  },
+  {
+    "repo": "HPHBPiOS",
+    "revision": "af47029c02e3548770896a4191ff073f1d2a7c40",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "disc": "1",
+    "media": "15BE2331",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "95adcb795a777baf92bf60eacc70ad2a101d5950da75d5b385aad1d776acd11a"
+      }
+    ]
+  },
+  {
+    "repo": "HPOPiOS",
+    "revision": "4855b8893b712e683be8a572930352e4e6b84523",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "disc": "1",
+    "media": "1CA0ED5C",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "9c59b114c4a7603050e0c7ae5d2a70965245ca8f50bb3814e330216f4fb88b00"
+      }
+    ]
+  },
+  {
+    "repo": "InjusticeiOS",
+    "revision": "6856ee1132ed7857b7471b0f47a513ad25551345",
+    "title": "Injustice: Gods Among Us Ultimate Edition",
+    "disc": "1",
+    "media": "6E8A6609",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "d27ddc5eb709af606b5e046f70a314bda68cdabdd0b46cccf0bff930fc946090"
+      }
+    ]
+  },
+  {
+    "repo": "ironManiOS",
+    "revision": "3acb4489fa746e353f6b1ecc991657bb5d464b58",
+    "title": "Iron Man",
+    "disc": "1",
+    "media": "3A8D6F4B",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "3e857d04568efd02c4f7b1ca4ab42892932fed0c7eeacdd1c4bd59606af1aaf6"
+      }
+    ]
+  },
+  {
+    "repo": "Left4Dead2iOS",
+    "revision": "bd763e78d976ee83abf10afa5e3912481a18fa1f",
+    "title": "Left 4 Dead 2",
+    "disc": "1",
+    "media": "0E79403B",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "b3ce6f0840cf5f19279ee69f20f3493eecdfb3e63dfa3dfc597196607c3a7ee4"
+      },
+      {
+        "path": "bin/datacache_360.dll",
+        "sha256": "e39ce46e272bd04deccb4a5881565130f5cf95b0d65b6b690a711df2a5d8f7d1"
+      },
+      {
+        "path": "bin/engine_360.dll",
+        "sha256": "01e9bcd3ec3019ef77ba1ce2d34c150edca13d92c1cbe9eb435d3e7a8506fdea"
+      },
+      {
+        "path": "bin/filesystem_stdio_360.dll",
+        "sha256": "7c06b7a671dea4845e9ca150a3d0cd121ee141f317dc9ebf26f5f7bad7159125"
+      },
+      {
+        "path": "bin/gameui_360.dll",
+        "sha256": "e5e41c9eac6cb7b7751d27e90a904c63597cca03526721214befdb0be5f86326"
+      },
+      {
+        "path": "bin/inputsystem_360.dll",
+        "sha256": "95bedbc5e2e55fa002f3b06366e9738f9649b26621012b1378b2cdcba422f3a9"
+      },
+      {
+        "path": "bin/launcher_360.dll",
+        "sha256": "00e74d1a51d77ba85275c842a1d6454cf4e43445f86a9b9a9c07244f1c1a7797"
+      },
+      {
+        "path": "bin/materialsystem_360.dll",
+        "sha256": "966a8e2d9ab8910d38a654ffd78a550cca692cf98640bea6329c04412745022c"
+      },
+      {
+        "path": "bin/scenefilecache_360.dll",
+        "sha256": "a6cfc87a9692c4c44fc0a19ab57e4744061430847cb7b62baa7822277fd6be55"
+      },
+      {
+        "path": "bin/shaderapidx9_360.dll",
+        "sha256": "481494d000aefd9c2d55b09dd7f6e0de9af38c8ba83b6bc4244c83d2b535435d"
+      },
+      {
+        "path": "bin/soundemittersystem_360.dll",
+        "sha256": "e0dc10b2f6ebef745be21d198f3a92cc131922b0afbc279f14fe203cffb87746"
+      },
+      {
+        "path": "bin/stdshader_dx9_360.dll",
+        "sha256": "6b4b60d4af402243bf7262c4fac14176cb34669490efa28fefb76e29e95c71c4"
+      },
+      {
+        "path": "bin/studiorender_360.dll",
+        "sha256": "07e4f6edc88e222e9aded81f29736ccdcb15c2fbb56a9e81c99eb3bbc0ed4180"
+      },
+      {
+        "path": "bin/tier0_360.dll",
+        "sha256": "a9c046fa9b27ce7227c0c5bedb4c699a54261e782d24447487fd44cc3be77b38"
+      },
+      {
+        "path": "bin/vgui2_360.dll",
+        "sha256": "faeeae95a66126061d8c419605ac48a1739c88ec2bbfe05cedc2e941344e0ca4"
+      },
+      {
+        "path": "bin/vguimatsurface_360.dll",
+        "sha256": "2b3d3acc093a9bdc61b2971b54368b14ac774fed22c3ee6edb77cd14e1f50d8c"
+      },
+      {
+        "path": "bin/vphysics_360.dll",
+        "sha256": "5e0d6676547fc41f048bbda843a9641feb03c3feacb154434ad5545d2e246d79"
+      },
+      {
+        "path": "bin/vscript_360.dll",
+        "sha256": "929ed9a4875df4958f379b5233b9bd8ddb157f782747cc33f680a71d16c6f7b1"
+      },
+      {
+        "path": "bin/vstdlib_360.dll",
+        "sha256": "e1a42662dbfb35ebb2d3489eff842e843978c451a69459ed8e80aa8cf719d6af"
+      },
+      {
+        "path": "left4dead2/bin/client_360.dll",
+        "sha256": "11237c221b4089317577c470cb092675f5e9e3b87d4115874917adf3699a73af"
+      },
+      {
+        "path": "left4dead2/bin/server_360.dll",
+        "sha256": "c8137e9d5632423703d716654cf25aaced5e47372a6b341ca37e896be3f0a432"
+      },
+      {
+        "path": "left4dead2/bin/matchmaking_360.dll",
+        "sha256": "700f43c988910b883758a81f1cb73031d9e3a364ab06bb6714b0e8f26c111944"
+      }
+    ]
+  },
+  {
+    "repo": "LegoHarryPotter14iOS",
+    "revision": "974528d5f85ea0da764730721d815537f4010954",
+    "title": "LEGO Harry Potter: Years 1-4",
+    "disc": "1",
+    "media": "3E371834",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "651f6275f76d1a0ff36d3e58e3dd7461a210177aad9fa3ee9f8af1f5b31a51e7"
+      }
+    ]
+  },
+  {
+    "repo": "LegoHarryPotter57iOS",
+    "revision": "f2aba13ecb59cb1dde0b8e63080bed129ce2be77",
+    "title": "LEGO Harry Potter: Years 5-7",
+    "disc": "1",
+    "media": "61D8E1DE",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "dae507951cbb068d00aad7e66bd9013e59cf3177a4eaa4cef6b29462edffd0c0"
+      }
+    ]
+  },
+  {
+    "repo": "MarvelUltimateiOS",
+    "revision": "1beba6ef605c3fdf393bc2b10d09cecd4be5cc88",
+    "title": "Marvel: Ultimate Alliance",
+    "disc": "1",
+    "media": "5A20A6D4",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "06d1d7811e1668a5c16afef5102ca59b00684dc1ea6184849418f59f022b86b7"
+      }
+    ]
+  },
+  {
+    "repo": "MEffect3iOS",
+    "revision": "da0a34ef0e3f92470ac0e59fb52d0362f7bc13bb",
+    "title": "Mass Effect 3",
+    "disc": "1",
+    "media": "445C882A",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "30c96e832e3b867b5c969ecd837abdb4345dd97d7a4400be18da0458937e2f20"
+      }
+    ]
+  },
+  {
+    "repo": "MPayne3iOS",
+    "revision": "4d79a3d264b37e61618fc986beeba74a3513be21",
+    "title": "Max Payne 3",
+    "disc": "1",
+    "media": "1DFE6863",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "95e5fba57aa7024016c7e9f56156be9997bf81a1c6f04cdca8c576cce7a55a50"
+      }
+    ]
+  },
+  {
+    "repo": "MetalGearSolid5iOS",
+    "revision": "e470d82581b7f3b22bc1a32dbd2d7905c09d2ff3",
+    "title": "Metal Gear Solid V: The Phantom Pain",
+    "disc": "1",
+    "media": "1395B6F2",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "8cc81ac91d64e4497f3608d61e752ad606ff9c7bb629f012752e98204b0b41ee"
+      }
+    ]
+  },
+  {
+    "repo": "MKombatiOS",
+    "revision": "357cd6fdab058b121924d0178af6bcc8ee47a5fd",
+    "title": "Mortal Kombat Komplete Edition",
+    "disc": "1",
+    "media": "6579DAFA",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "e51751328751287b2a6113c815b99f470d1ea0c88f5d9d9f9b1942a28b3e7f6d"
+      }
+    ]
+  },
+  {
+    "repo": "NarutoStorm2iOS",
+    "revision": "c51aaaf09706aa27a968fe65926d45af0de86f10",
+    "title": "Naruto Shippuden: Ultimate Ninja Storm 2",
+    "disc": "1",
+    "media": "6501C146",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "c0a951350811272cc9dbc69a3c73e8a168065470098cd9301595781d08b1b6ab"
+      }
+    ]
+  },
+  {
+    "repo": "NarutoStorm3iOS",
+    "revision": "86f0fb316580d9a056b0724b604a25e44473f706",
+    "title": "Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst",
+    "disc": "1",
+    "media": "2576927D",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "3dcf81775e8ae754752014c7a947e577f5c8fcba2cc194a51cf44d936e192f56"
+      }
+    ]
+  },
+  {
+    "repo": "NarutoStormRevolutioniOS",
+    "revision": "62314b85b94aeef71ac280f746fa3cf957b0545a",
+    "title": "Naruto Shippuden: Ultimate Ninja Storm Revolution",
+    "disc": "1",
+    "media": "29E320A9",
+    "files": [
+      {
+        "path": "Default.xex",
+        "sha256": "b9fd8ac231a96560db2b54340880f2c3d7e8d4cd4cfa1153112077f2fa8af777"
+      }
+    ]
+  },
+  {
+    "repo": "NCA14iOS",
+    "revision": "6f758f9c8462f5df5ab376108672fdf7b3f742fa",
+    "title": "NCAA Football 14",
+    "disc": "1",
+    "media": "25ACE521",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "b6697d5363bda8e61b5d56fbc5f177e707f0dfa6cfbbd4c25231c40defdc7667"
+      }
+    ]
+  },
+  {
+    "repo": "NFSMWiOS",
+    "revision": "bbb4d66aa5d2f85df39b0005cb65bf7d9bb01570",
+    "title": "Need for Speed: Most Wanted",
+    "disc": "1",
+    "media": "00000000",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "aebdf3c14d1e4e4ed2c130d94bc1a0e97bd6d5bf39bdfdef33c3909c9cc4ba4c"
+      }
+    ]
+  },
+  {
+    "repo": "NFSRuniOS",
+    "revision": "c5564e2e353f2a52b2a8135f1f44da24b412e97e",
+    "title": "Need for Speed: The Run",
+    "disc": "1",
+    "media": "7ADE6DD0",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "1260efc384b48c05d1db73385959bceb3e89720ce91a3a393267cb6226d5f26e"
+      },
+      {
+        "path": "nfs.splash.xex",
+        "sha256": "8f33c8cfd517c46a1fb01e38ce6efba959514d8a0ae562e5d9b09c06f31f6a97"
+      },
+      {
+        "path": "nfs.main.xex",
+        "sha256": "75416c1c96cb119ecc1d582bc2d75c53151c8a196aeb3d6f4db172820a154564"
+      },
+      {
+        "path": "engine.buildinfo.xex",
+        "sha256": "f2509d1ee3c212bdbbb5540369ff6190de97d52d944184dd7b22d4da34b3f618"
+      }
+    ]
+  },
+  {
+    "repo": "Payday2iOS",
+    "revision": "fa653bd146af93fff037bfb426b50773e26ab18d",
+    "title": "PAYDAY 2",
+    "disc": "1",
+    "media": "53E88EFA",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "34364d3e03f0ea3d2d738c744d28d3664370e19515438b5b26c79445c30743b1"
+      }
+    ]
+  },
+  {
+    "repo": "KongiOS",
+    "revision": "1e55b3734b62663915ce32fe88f240461b8c0569",
+    "title": "Peter Jackson's King Kong: The Official Game of the Movie",
+    "disc": "1",
+    "media": "00000000",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "d4d01147c0371842eca180b141938a69edd1c1112b9df6f4f200339879763d58"
+      }
+    ]
+  },
+  {
+    "repo": "PiratesAtWorldsEndiOS",
+    "revision": "58f8b4debdba375aff24b9625e72563c2ebb1394",
+    "title": "Pirates of the Caribbean: At World's End",
+    "disc": "1",
+    "media": "66DCBB9F",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "17b19a8cd6635a13e098f2353b378628bec24fa9d5ac704477d0f185b0b960f8"
+      }
+    ]
+  },
+  {
+    "repo": "POPTFSiOS",
+    "revision": "45bb09357cd1b83297b75bf954e0426bb4ceda89",
+    "title": "Prince Of Persia - The Forgotten Sands",
+    "disc": "1",
+    "media": "28015E83",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "b2b1593e27b99bae4974e084fefcb069e9436d017144e6268e102e3163c806ac"
+      }
+    ]
+  },
+  {
+    "repo": "Prototype2iOS",
+    "revision": "f92d37bea851f04e7e522709c50d222d037e642e",
+    "title": "Prototype 2",
+    "disc": "1",
+    "media": "74E2C6CD",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "610cc5655e94c25a8580ac3800565ea9ddbf12b567d6bda464dfd3904972a807"
+      }
+    ]
+  },
+  {
+    "repo": "Skate3iOS",
+    "revision": "87b3a887aa5f5b087cfb8eaeabb3e04faf3d9002",
+    "title": "Skate 3",
+    "disc": "1",
+    "media": "5C087C2C",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "1db39496585c521d17a2137804f42cf73ebed2b32cac166ec42dbf772f4dcf7f"
+      },
+      {
+        "path": "data/webkit/eawebkit.xex",
+        "sha256": "0ee66b9558c888147f4ffdfd748cfc28950e80e46a97321da2de2afdb068523f"
+      }
+    ]
+  },
+  {
+    "repo": "SleepingDogsiOS",
+    "revision": "d6cfa02ecdf56335c2c4e65e76d36dc359ba6bc3",
+    "title": "Sleeping Dogs",
+    "disc": "1",
+    "media": "76B40B17",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "82e49d766de980b04d92b91f5dcd2a52fd7a69086b10fae9b80595a972de5e79"
+      }
+    ]
+  },
+  {
+    "repo": "SpecOpsiOS",
+    "revision": "d7347eeea942cdbdec1608d7c8ea72235cb9dcff",
+    "title": "Spec Ops: The Line",
+    "disc": "1",
+    "media": "22D4312F",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "9615cdb648b1c67d8636f5ad4efcd33e6b5fbf808a811da0c3e3e7fe5fac8ec7"
+      }
+    ]
+  },
+  {
+    "repo": "Spiderman3iOS",
+    "revision": "7eda21ea1f53786239c9bf00b3ae4895781c64f9",
+    "title": "Spider-Man 3",
+    "disc": "1",
+    "media": "5E753988",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "b1593898e3c6c9dc1e78957ed5c7507ccaec3d9914efa9cc734aa9ff33b0607e"
+      }
+    ]
+  },
+  {
+    "repo": "SpidermanSDiOS",
+    "revision": "61f8e59eda3b4d540141ca8f072971952a356a0e",
+    "title": "Spider-Man: Shattered Dimensions",
+    "disc": "1",
+    "media": "06AAF6AB",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "02fc7df33afb94fb2e3a0cf7ccfbf59cc357beb6351cc3c906a60e56aaf487f4"
+      },
+      {
+        "path": "data/gamelogic.dll",
+        "sha256": "fee24e5257c3c735ba0a8a01dbe9d01fa8a2abb97d48ed5d90f7350ce8179fc6"
+      }
+    ]
+  },
+  {
+    "repo": "TKNiOS",
+    "revision": "db09060d04c69ebd34b6d0589473a08cc949b487",
+    "title": "Tekken 6",
+    "disc": "1",
+    "media": "7E3BCAE2",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "ee138a4fe8d32a0edc131451377f4377041a49626153fa992db24f5420a7f15c"
+      }
+    ]
+  },
+  {
+    "repo": "TerminatorSalvationiOS",
+    "revision": "f72a426b0cb8176af1d1de01a29212750c6644c5",
+    "title": "Terminator Salvation",
+    "disc": "1",
+    "media": "2B7F4651",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "a5f005f86399243f7e9f1b617df15ebcb57132c9d68e2e424939d5295492b47e"
+      }
+    ]
+  },
+  {
+    "repo": "AmazingSpidermaniOS",
+    "revision": "a5450cf62fa137a71806fe717af1e30cc1c519ab",
+    "title": "The Amazing Spider-Man",
+    "disc": "1",
+    "media": "63461509",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "7b10cddd19ea8ceb923581dddc9642bbf1c3c76301d34144d61851dc8ab4edf2"
+      }
+    ]
+  },
+  {
+    "repo": "AmazingSpiderman2iOS",
+    "revision": "78f139b65720443188830c5fa9def4b07f99aa4b",
+    "title": "The Amazing Spider-Man 2",
+    "disc": "1",
+    "media": "65642734",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "d5ae426693a4a5476287f6d89db8d195f4a09edea24604dd4a7faae9203ff7f4"
+      }
+    ]
+  },
+  {
+    "repo": "PrinceCaspianiOS",
+    "revision": "a08a59aad66eac9521c2b9c32cc0d6c795648c40",
+    "title": "The Chronicles of Narnia: Prince Caspian",
+    "disc": "1",
+    "media": "21878591",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "ed6945a369eeae462952b4b0d7872f91a80971f6fe38ed2a3c341c214b7b714c"
+      }
+    ]
+  },
+  {
+    "repo": "EvilWithiniOS",
+    "revision": "f01195672606314c130904456f114c17045e1e77",
+    "title": "The Evil Within",
+    "disc": "1",
+    "media": "32232F34",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "3f8fa3e6212ebcfcdcab8ac834aced99ed6a9cab45d8e8e698f0ddc2347013bc"
+      }
+    ]
+  },
+  {
+    "repo": "IncredibleHulkiOS",
+    "revision": "e783188e955492e10b519dd08509673f4bbd0b6c",
+    "title": "The Incredible Hulk",
+    "disc": "1",
+    "media": "347A80F6",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "0d99a3df3d4947d2af0c85971e9ffe894fc4aa96d115c41c8b3226f139a8d5ad"
+      }
+    ]
+  },
+  {
+    "repo": "LastRemnantiOS",
+    "revision": "3a7f97cd569dba32bcf64cc58ccdd7f031008180",
+    "title": "The Last Remnant",
+    "disc": "1",
+    "media": "71EEF6B4",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "9d759f7eb34b9afd1a50316091a14c02b13b9722361ee1bab574caa8e13deed7"
+      }
+    ]
+  },
+  {
+    "repo": "LOTRConquestiOS",
+    "revision": "af37244acce23a4c49b93673d3dd71f43d6f4cf4",
+    "title": "The Lord of the Rings: Conquest",
+    "disc": "1",
+    "media": "46B1AEB5",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "9bb8376bc7289957e1272960cc1eeb8d4061a02f17433d09e3d3df2f660b9ecf"
+      }
+    ]
+  },
+  {
+    "repo": "BattleForMiddleEarth2iOS",
+    "revision": "ffbccbbbb59574f67061c923c39a228a5f504be3",
+    "title": "The Lord of the Rings: The Battle for Middle-earth II",
+    "disc": "1",
+    "media": "15EBA2C6",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "3172f89a5cf0d440442c9cbfcc93990c1bfe886f907bc735664efad40cbe33dc"
+      }
+    ]
+  },
+  {
+    "repo": "WarInTheNorthiOS",
+    "revision": "2fe746941491cd9154e9c0807824671fdabd55f7",
+    "title": "The Lord of the Rings: War in the North",
+    "disc": "1",
+    "media": "28B58E56",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "d414f2f117eb5e9ed7dd66d3f0a60a11a4364b393c5179ed038e3b14b6d62539"
+      }
+    ]
+  },
+  {
+    "repo": "SplinterCellBlacklistiOS",
+    "revision": "70558e7ee6cc7260de4001a54296e96d7bf424f0",
+    "title": "Tom Clancy's Splinter Cell: Blacklist",
+    "disc": "1",
+    "media": "054F5A57",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "a06d1abff7d0e2ccde6ce7205a54149927fd30e3d71553d10cda18d6ca745344"
+      }
+    ]
+  },
+  {
+    "repo": "WatchDogsiOS",
+    "revision": "ce5c35bb8c9ad09f448c467a9a3a48701e707e20",
+    "title": "Watch Dogs",
+    "disc": "2",
+    "media": "54A95DF1",
+    "files": [
+      {
+        "path": "game.xex",
+        "sha256": "1df9ed10a49f723e577ee3277a49f71fe6ab985c62e9d40c0618f921561a04aa"
+      }
+    ]
+  },
+  {
+    "repo": "WolfensteiniOS",
+    "revision": "722422802630bcc88c1d380c3d690bccba5f55eb",
+    "title": "Wolfenstein",
+    "disc": "1",
+    "media": "614BF7F6",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "24a29c7959b5b21c0db89a0383a5aff4ce1883e89155b8c1c4239c94176d1777"
+      }
+    ]
+  },
+  {
+    "repo": "WWE2K17iOS",
+    "revision": "7371c899cb2d870a95f55f0c4ee85a971c82e60a",
+    "title": "WWE 2K17",
+    "disc": "1",
+    "media": "4F44F525",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "5bf7c6b184bb909a421d3cfa0febe231648b0d75477b7359bf81a53a2e63d3df"
+      }
+    ]
+  },
+  {
+    "repo": "WolverineiOS",
+    "revision": "4691e0e945ee47e406b9565a6817dce7d0e53345",
+    "title": "X-Men Origins: Wolverine",
+    "disc": "1",
+    "media": "09FF5403",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "2f987f7ba3415bf9d1bc63bac3e671fd534eb33bb53878e816500c01bcd15378"
+      }
+    ]
+  },
+  {
+    "repo": "XMenOfficialGameiOS",
+    "revision": "fdfffedfeac3a1741ea092431afbc0ab468a7e1c",
+    "title": "X-Men: The Official Game",
+    "disc": "1",
+    "media": "572D8DEC",
+    "files": [
+      {
+        "path": "default.xex",
+        "sha256": "6cbac644c340892ff7c59488d3f621a3562fafc8e672cd3691e2d67b8b618473"
+      }
+    ]
+  }
+]

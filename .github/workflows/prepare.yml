@@ -1,0 +1,47 @@
+name: 1. Prepare game
+on:
+  workflow_dispatch:
+    inputs:
+      game:
+        description: Public ibuhs port name or URL from the phone guide (e.g. Halo4iOS)
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency: prepare-game
+jobs:
+  prepare:
+    if: github.event.repository.private && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Import the pinned public source without running it
+        shell: bash
+        env:
+          GAME: ${{ inputs.game }}
+        run: |
+          python3 ci/ports.py prepare "$GAME" | tee "$RUNNER_TEMP/game.md"
+          cat "$RUNNER_TEMP/game.md" >> "$GITHUB_STEP_SUMMARY"
+          git add -f -- port game.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Prepare selected Xbox 360 port for private builds"
+            git push origin HEAD:main
+          fi
+      - name: Prepare a private draft for the user's files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY --jq .private)" = true
+          if ! gh release view game-input >/dev/null 2>&1; then
+            gh release create game-input --draft --target "$(git rev-parse HEAD)" \
+              --title 'Game inputs' --notes-file "$RUNNER_TEMP/game.md"
+          fi
+          echo "[Open Releases to edit the draft]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases)" >> "$GITHUB_STEP_SUMMARY"

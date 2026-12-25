@@ -1,0 +1,61 @@
+name: 2. Build unsigned IPA
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: private-build
+  cancel-in-progress: false
+jobs:
+  build:
+    if: >-
+      github.event.repository.private &&
+      ((github.event_name == 'release' && github.event.release.tag_name == 'game-input') ||
+       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'))
+    runs-on: macos-26
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Verify private release and download only the required files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY --jq .private)" = true
+          test "$(gh release view game-input --json isDraft --jq .isDraft)" = false
+          mkdir -p inputs/downloads
+          python3 ci/ports.py assets > inputs/assets.txt
+          while IFS= read -r asset; do
+            gh release download game-input --pattern "$asset" --dir inputs/downloads
+          done < inputs/assets.txt
+          python3 ci/ports.py stage
+      - name: Prepare the pinned ARM64 SDK and iOS runtime
+        run: |
+          test "$(uname -m)" = arm64
+          xcrun --sdk iphoneos --show-sdk-version
+          cmake --version
+          command -v ninja || brew install ninja
+          ci/sdk.sh
+          ci/runtime.sh
+      - name: Generate C++ and apply port fixes
+        run: ci/generate.sh
+      - name: Compile and link for iOS
+        env:
+          PORT_INPUTS: inputs
+        run: ci/build.sh
+      - name: Verify ARM64 and package the unsigned app
+        run: python3 ci/package.py
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: unsigned-ipa
+          path: dist/*-unsigned.ipa
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 3

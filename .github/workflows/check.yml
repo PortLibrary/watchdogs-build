@@ -1,0 +1,23 @@
+name: Check template without game files
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python3 ci/test_ports.py
+      - name: Import one public source snapshot in a clean checkout
+        run: |
+          python3 ci/ports.py prepare Halo4iOS
+          python3 ci/ports.py assets
+          mkdir inputs
+          ci/runtime.sh
+          ci/sdk.sh

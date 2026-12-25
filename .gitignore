@@ -1,0 +1,17 @@
+/build/
+/dist/
+/inputs/
+.DS_Store
+__pycache__/
+*.ipa
+*.iso
+*.xex
+*.mobileprovision
+*.p12
+
+/port/
+*.dll
+*.xexp
+*.pfx
+*.key
+*.app/

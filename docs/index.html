@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10101d">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Xbox 360 to iOS · Phone build guide</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><b><i></i> 360 / iOS</b><a href="https://github.com/ibuhs/xbox360-ipa">GitHub ↗</a></header>
+<div class="hero">
+<div><span class="label">PHONE BUILD GUIDE</span>
+<h1>Your game.<br><em>Your IPA.</em></h1></div>
+<div class="disc" aria-hidden="true"></div>
+</div>
+<p>Choose a port and use your own disc image. GitHub runs the Mac build. You get an unsigned iOS app.</p>
+<label for="game">Choose your game</label>
+<select id="game"><option>Loading catalog…</option></select>
+<p id="info" role="status"></p>
+<div id="content" hidden>
+<section class="purple">
+<h2><span>01</span> Create a private copy</h2>
+<div class="tabs"><button id="ai" aria-pressed="true">With AI help</button><button id="manual" aria-pressed="false">GitHub only</button></div>
+<div id="agent">
+<p>Copy this into Codex or Claude Code with GitHub access. If your assistant can only read repos, use the GitHub steps.</p>
+<textarea id="prompt" rows="5" readonly aria-label="AI setup prompt"></textarea>
+<button id="copy">Copy setup prompt</button>
+</div>
+<div id="direct" hidden>
+<p>Choose <strong>Private</strong> when creating the copy. In your copy open <strong>Actions → 1. Prepare game → Run workflow</strong>. Use main and enter the port below.</p>
+<code id="port"></code>
+<a class="button" href="https://github.com/ibuhs/xbox360-ipa/generate" target="_blank" rel="noopener">Create private copy ↗</a>
+</div>
+<small>The workflow copies the <a id="source" target="_blank" rel="noopener">pinned game source</a> and creates a draft release. Keep one game per copy.</small>
+</section>
+<section class="mint">
+<h2><span>02</span> Get the game files</h2>
+<p id="media"></p>
+<p>Download the ISO to your device first. This page reads it locally. Save each verified file to Files with its original name.</p>
+<input type="file" hidden id="iso">
+<button id="choose">Choose ISO from Files</button>
+<div id="files"></div>
+<p id="status" role="status"></p>
+<div id="result" hidden>
+<button id="share">Share or Save to Files</button>
+<a id="save" class="button" download>Download</a>
+</div>
+</section>
+<section class="gold">
+<h2><span>03</span> Publish the private release</h2>
+<p>In your copy, check the <strong>Private</strong> badge. Under Releases, edit the <code>game-input</code> draft. Attach all files listed above and publish. This starts a macOS job that may use <a href="https://docs.github.com/en/billing/concepts/product-billing/github-actions">paid minutes</a>.</p>
+<label for="repo">Your private copy</label>
+<input id="repo" placeholder="username/my-build" autocapitalize="none" autocomplete="off" spellcheck="false">
+<small id="hint">Enter owner/name to create shortcuts. This page can’t check visibility.</small>
+<a class="button" hidden id="releases" target="_blank" rel="noopener">Open my releases ↗</a>
+<small>Never attach game files to the public template or paste them into a chat. Anyone with access to your copy can read the release.</small>
+</section>
+<section class="blue">
+<h2><span>04</span> Download your IPA</h2>
+<p>Open <strong>Actions → 2. Build unsigned IPA</strong>. Select the successful run, then <strong>Artifacts → unsigned-ipa</strong> within three days. Unzip once in Files.</p>
+<a class="button" hidden id="runs" target="_blank" rel="noopener">View my builds ↗</a>
+<p>If no run started, use <strong>Run workflow</strong> on main. Signing and installation are separate. Keep your disc image for gameplay.</p>
+</section>
+</div>
+<footer>Catalog entries pass source layout checks. Build and gameplay compatibility vary by port. <a href="https://github.com/ibuhs/xbox360-ipa#compatibility">Compatibility notes ↗</a></footer>
+</main>
+<script src="disc.js"></script><script src="ui.js"></script>
+</html>
