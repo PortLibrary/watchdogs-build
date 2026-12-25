@@ -1,0 +1,13 @@
+{
+  "repo": "WatchDogsiOS",
+  "revision": "ce5c35bb8c9ad09f448c467a9a3a48701e707e20",
+  "title": "Watch Dogs",
+  "disc": "2",
+  "media": "54A95DF1",
+  "files": [
+    {
+      "path": "game.xex",
+      "sha256": "1df9ed10a49f723e577ee3277a49f71fe6ab985c62e9d40c0618f921561a04aa"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+template_dir = "templates"
+
+[project]
+name = "watchdogs"
+sdk_version = "0.13.1"
+game_root = "input"
+
+# default.xex is only a launcher that installs Disc 1 to the hard drive and then replaces itself
+# with game.xex. The app starts game.xex directly (--title.entry).
+[entrypoint]
+file_path = "input/game.xex"
+out_directory_path = "generated/default"
+setjmp_address = 0x838B7B90
+longjmp_address = 0x838B7E60
+
+[vector_math]
+vexptefp = "exact"
+
+# The shared body of a family of reverse-copy thunks ("li r5,N; b 0x8249F310"); codegen merged it
+# into the first thunk, 0x8249F2E8.
+[functions]
+"0x8249F310" = { size = 0xB0 }

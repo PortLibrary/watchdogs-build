@@ -1,0 +1,42 @@
+{
+  "title": "Watch Dogs",
+  "title_id": "555308B7",
+  "version": "0.0.0.6",
+  "discs": {
+    "1": {
+      "media_id": "1DEB466B",
+      "executables": {
+        "default.xex": "14b8a303ec03d015de9a7fbead392bf32fd51525ad8238671329258e76e4f361"
+      },
+      "required_files": {
+        "installation1/worlds/windy_city/windy_city.dat": 3180144082,
+        "installation1/worlds/windy_city/windy_city.dup": 16002520,
+        "installation1/worlds/windy_city/windy_city.fat": 3138292,
+        "installation1/worlds/windy_city/windy_city.fatt": 2854580,
+        "installation1/worlds/windy_city/windy_city_english.dat": 21044986,
+        "installation1/worlds/windy_city/windy_city_english.fat": 731252,
+        "installation1/worlds/windy_city/windy_city_french.dat": 21007240,
+        "installation1/worlds/windy_city/windy_city_french.fat": 731252,
+        "installation1/worlds/windy_city/windy_city_german.dat": 21011246,
+        "installation1/worlds/windy_city/windy_city_german.fat": 731252,
+        "installation1/worlds/windy_city/windy_city_italian.dat": 21104130,
+        "installation1/worlds/windy_city/windy_city_italian.fat": 731252,
+        "installation1/worlds/windy_city/windy_city_spanish.dat": 20961850,
+        "installation1/worlds/windy_city/windy_city_spanish.fat": 731252,
+        "installation2/common.dat": 127649253,
+        "installation2/common.fat": 163781,
+        "installation2/shadersobj.dat": 23783620,
+        "installation2/shadersobj.fat": 212,
+        "installation2/sound.dat": 1497915597,
+        "installation2/sound.fat": 125796
+      }
+    },
+    "2": {
+      "media_id": "54A95DF1",
+      "executables": {
+        "default.xex": "ac67de22a17b94926b66cd15980db2d7ef9724a9c079bac3f3a305ec94539b73",
+        "game.xex": "1df9ed10a49f723e577ee3277a49f71fe6ab985c62e9d40c0618f921561a04aa"
+      }
+    }
+  }
+}
